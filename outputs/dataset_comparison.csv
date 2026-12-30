@@ -1,0 +1,4 @@
+Dataset,Geographic coverage,Main data,Potential application,Relevance
+Selected rabies ML dataset,Tanzania,"Animal, patient and ward-month outbreak records",Diagnosis and outbreak prediction,Directly supports next-month case prediction
+Southeast Tanzania rabies reservoir dataset,"Lindi and Mtwara, Tanzania","Animal bites, animal cases and transmission information",Rabies reservoir and transmission analysis,Useful for studying animal-related transmission patterns
+Historical Kenya rabies surveillance data,Kenya,Historical rabies surveillance records,Long-term rabies trends,Provides a historical surveillance comparison

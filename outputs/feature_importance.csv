@@ -1,0 +1,36 @@
+Feature,Importance
+numeric__previous_vax_coverage,0.2562694617902174
+numeric__previous_dog_pop,0.15729477226360006
+numeric__previous_suspected_cases,0.11573873467486864
+numeric__previous_n_Domestic dog,0.0924612882214946
+numeric__previous_n_Not vaccinated,0.07818198571747854
+numeric__previous_n_Vaccinated,0.07417831162041938
+numeric__month,0.07036476104286041
+ward__Ward_Rung'abure,0.03869596032350436
+numeric__previous_n_livestock,0.03051417866290598
+ward__Ward_Ring'wani,0.02191925012324206
+ward__Ward_Kebanchebanche,0.011236292034911765
+ward__Ward_Nyamoko,0.011188417279596075
+numeric__previous_n_wildlife,0.007964028111040307
+ward__Ward_Nyamatare,0.007777437307802611
+ward__Ward_Nyansurura,0.004997174430856633
+ward__Ward_Kisangura,0.003932242851729249
+ward__Ward_Kyambahi,0.003733681977663465
+ward__Ward_Machochwe,0.002848733746988273
+ward__Ward_Kenyamonta,0.0021815433321403445
+ward__Ward_Sedeco,0.0018541288385239408
+ward__Ward_Mosongo,0.0016718147270241976
+ward__Ward_Majimoto,0.0015146465604764297
+ward__Ward_Mbalibali,0.001165914741743227
+ward__Ward_Uwanja wa Ndege,0.0008397449045776474
+ward__Ward_Kisaka,0.0006555290360968801
+ward__Ward_Geitasamo,0.0004386786744719949
+ward__Ward_Manchira,0.00017824785122701748
+ward__Ward_Magange,0.00011522102852413215
+ward__Ward_Busawe,8.550498025198557e-05
+ward__Ward_Mugumu,2.3131437624033415e-06
+ward__Ward_Ikoma,0.0
+ward__Ward_Issenye,0.0
+ward__Ward_Morotonga,0.0
+ward__Ward_Natta,0.0
+ward__Ward_Nyambureti,0.0
